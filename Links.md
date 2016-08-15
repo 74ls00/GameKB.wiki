@@ -4,7 +4,7 @@ Welcome to the GameKB wiki!
 
 [Тема на гикборде. Форум разработки](http://forum.geekboards.ru/index.php?topic=13140)
 
-
+[Подсветка на гикборде.](http://forum.geekboards.ru/index.php?topic=19280.new)
 
 
 
