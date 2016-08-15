@@ -4,5 +4,15 @@ Welcome to the GameKB wiki!
 
 [Тема на гикборде. Форум разработки](http://forum.geekboards.ru/index.php?topic=13140)
 
+
+
+
+
+Кирпичики.
+
+[Инструкция по Flip](http://we.easyelectronics.ru/AVR/obzor-programmatora-avrisp-mkii.html)
+
+[Ищем usb на коте.](http://radiokot.ru/forum/viewtopic.php?f=29&t=134473&p=2833033)
+
 Глухая тема о подсветке на [PG](http://forums.playground.ru/hardware/peripheral/podsvetki_klaviatur-910979/)
 
