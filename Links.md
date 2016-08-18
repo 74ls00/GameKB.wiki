@@ -16,3 +16,4 @@ Welcome to the GameKB wiki!
 
 Глухая тема о подсветке на [PG](http://forums.playground.ru/hardware/peripheral/podsvetki_klaviatur-910979/)
 
+http://radiokot.ru/forum/viewtopic.php?f=57&t=133704
