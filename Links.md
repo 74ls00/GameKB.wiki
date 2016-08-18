@@ -14,6 +14,8 @@ Welcome to the GameKB wiki!
 
 [Ищем usb на коте.](http://radiokot.ru/forum/viewtopic.php?f=29&t=134473&p=2833033)
 
+[Ищем подложку на коте](http://radiokot.ru/forum/viewtopic.php?f=29&t=133879)
+
 Глухая тема о подсветке на [PG](http://forums.playground.ru/hardware/peripheral/podsvetki_klaviatur-910979/)
 
 http://radiokot.ru/forum/viewtopic.php?f=57&t=133704
