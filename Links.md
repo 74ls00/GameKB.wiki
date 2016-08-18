@@ -19,3 +19,5 @@ Welcome to the GameKB wiki!
 http://radiokot.ru/forum/viewtopic.php?f=57&t=133704
 
 http://radiokot.ru/forum/viewtopic.php?f=9&t=134177&p=2834973
+
+http://python.su/forum/topic/30519/
