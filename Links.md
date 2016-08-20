@@ -10,6 +10,8 @@ Welcome to the GameKB wiki!
 
 Кирпичики.
 
+[Arduino usb на коте](http://radiokot.ru/forum/viewtopic.php?f=57&t=134677&p=2837216)
+
 [Cherry MX Выбор колпачков](http://forum.geekboards.ru/index.php?topic=19977) на гикборде.
 
 [Инструкция по Flip](http://we.easyelectronics.ru/AVR/obzor-programmatora-avrisp-mkii.html)
