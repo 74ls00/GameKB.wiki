@@ -31,3 +31,9 @@ http://python.su/forum/topic/30519/
 http://radiokot.ru/forum/viewtopic.php?uid=40552&f=57&t=134677&start=0
 
 http://electronix.ru/forum/index.php?showtopic=68372&st=1110&gopid=1444410&#entry1444410
+
+RGB
+
+http://lightportal.at.ua/publ/videoehkrany_2d/radiokotomatrica/8-1-0-33
+
+http://radiokot.ru/circuit/light/run/52/
