@@ -37,3 +37,9 @@ RGB
 http://lightportal.at.ua/publ/videoehkrany_2d/radiokotomatrica/8-1-0-33
 
 http://radiokot.ru/circuit/light/run/52/
+
+http://python.su/forum/topic/31899/?page=1#post-173952
+
+http://python.su/forum/topic/30519/?page=2#post-173920
+
+http://python.su/forum/topic/31887/?page=1#post-173836
